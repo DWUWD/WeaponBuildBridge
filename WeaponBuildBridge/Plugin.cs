@@ -11,7 +11,7 @@ namespace WeaponBuildBridge
     [BepInDependency("com.sptushonka.core", "~5.0.0")]
     public class Plugin : BasePlugin
     {
-        public const string Guid = "com.oofpm.weaponbuildbridge";
+        public const string Guid = "com.dwuwd.weaponbuildbridge";
         public const string Name = "Weapon Build Bridge";
         public const string Version = "1.0.0";
 

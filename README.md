@@ -79,6 +79,18 @@ AI의 도움을 받아 작성되었고, 개발자의 검수 및 테스트를 완
 
 문제가 있으면 [GitHub 이슈](https://github.com/DWUWD/WeaponBuildBridge/issues)로 제보해 주세요.
 
+## 빌드 방법
+
+.NET 10 SDK가 필요합니다. 저장소 루트에서 실행하세요.
+
+```bash
+dotnet build WeaponBuildBridge -c Release
+```
+
+의존 패키지는 `nuget.config`에 적힌 SP-Tushonka NuGet 피드에서 자동으로 받아오므로, SPT 설치본은 필요하지 않습니다.
+
+산출물은 `dist/BepInEx/plugins/WeaponBuildBridge/WeaponBuildBridge.dll`입니다. `dist` 폴더 내용을 SPT 게임 폴더에 복사하면 설치됩니다.
+
 ## 라이선스
 
 MIT License. [LICENSE](LICENSE)를 참고하세요.
@@ -161,6 +173,18 @@ Created with the help of AI, and reviewed and tested by the developer.
 ## Report an issue
 
 If you run into a problem, please report it as a [GitHub issue](https://github.com/DWUWD/WeaponBuildBridge/issues).
+
+## Building
+
+You need the .NET 10 SDK. Run this from the repository root:
+
+```bash
+dotnet build WeaponBuildBridge -c Release
+```
+
+Dependencies are restored automatically from the SP-Tushonka NuGet feed listed in `nuget.config`, so no SPT install is required.
+
+The output is `dist/BepInEx/plugins/WeaponBuildBridge/WeaponBuildBridge.dll`. Copy the contents of `dist` into your SPT game folder to install it.
 
 ## License
 
